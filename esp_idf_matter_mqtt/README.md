@@ -1,0 +1,1 @@
+This is a clone of the esp-idf/examples/protocols/mqtt/tcp example with support for aws iot core.

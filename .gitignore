@@ -1,0 +1,5 @@
+keys/
+build/
+.vscode/
+.DS_Store
+aws_config.h
